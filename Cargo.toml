@@ -1,0 +1,9 @@
+[package]
+name = "rust-server"
+version = "0.1.0"
+edition = "2021"
+authors = ["Elioenai Riverson <eriverson91@gmail.com>"]
+description = "A lightweight HTTP server in Rust built on std::net."
+license = "MIT"
+
+[dependencies]
